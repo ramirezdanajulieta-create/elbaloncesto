@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260615131741C5LQVH</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260615131741POC2U1</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.1</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>EL BALONCESTO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Paula Sofia Zanguña </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1781544539961</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>d93207e2-74ba-4563-8b0f-b1d1e266b51e</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Unidad 1: Introducción al baloncesto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Unidad 1: Introducción al baloncesto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Unidad 1: Introducción al baloncesto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>d93207e2-74ba-4563-8b0f-b1d1e266b51e</odePageId>
+      <odeBlockId>block-mqfhofo6-k8v6xuf9s</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>d93207e2-74ba-4563-8b0f-b1d1e266b51e</odePageId>
+          <odeBlockId>block-mqfhofo6-k8v6xuf9s</odeBlockId>
+          <odeIdeviceId>idevice-1781544637009-1cm8yjq0p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El baloncesto es un deporte colectivo que ha ganado gran popularidad en todo el mundo gracias a su dinamismo, emoción y capacidad para fomentar el trabajo en equipo. Conocer sus orígenes, reglas básicas y la función de cada jugador es fundamental para comprender cómo se desarrolla este deporte dentro de la cancha.</p>
+<p>En esta unidad se explorarán los aspectos esenciales del baloncesto, incluyendo su historia, las principales reglas de juego, las características de la cancha y las posiciones de los jugadores. Estos conocimientos permitirán a los estudiantes reconocer la importancia de la organización, la disciplina y la cooperación dentro de un equipo deportivo.<img src="{{context_path}}/content/resources/images (2).jpg" width="614" height="344" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781544637009-1cm8yjq0p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El baloncesto es un deporte colectivo que ha ganado gran popularidad en todo el mundo gracias a su dinamismo, emoción y capacidad para fomentar el trabajo en equipo. Conocer sus orígenes, reglas básicas y la función de cada jugador es fundamental para comprender cómo se desarrolla este deporte dentro de la cancha.</p>\n<p>En esta unidad se explorarán los aspectos esenciales del baloncesto, incluyendo su historia, las principales reglas de juego, las características de la cancha y las posiciones de los jugadores. Estos conocimientos permitirán a los estudiantes reconocer la importancia de la organización, la disciplina y la cooperación dentro de un equipo deportivo.<img src=\"{{context_path}}/content/resources/images (2).jpg\" width=\"614\" height=\"344\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfhplkf-v24c1peoh</odePageId>
+  <odeParentPageId>d93207e2-74ba-4563-8b0f-b1d1e266b51e</odeParentPageId>
+  <pageName>Sección 1: Historia y reglas basicas </pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 1: Historia y reglas basicas </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfhplkf-v24c1peoh</odePageId>
+      <odeBlockId>block-mqfhpn4q-utuuy5vzf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfhplkf-v24c1peoh</odePageId>
+          <odeBlockId>block-mqfhpn4q-utuuy5vzf</odeBlockId>
+          <odeIdeviceId>idevice-1781544693337-6qkzcycwc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El baloncesto es un deporte de equipo creado en 1891 por el profesor canadiense James Naismith. Su objetivo era desarrollar una actividad física que pudiera practicarse en espacios cerrados durante el invierno.</p>
+<p>Este deporte se juega entre dos equipos de cinco jugadores cada uno. El objetivo principal es anotar puntos introduciendo el balón en la canasta del equipo contrario y evitar que el adversario haga lo mismo.</p>
+<p>Entre las reglas más importantes se encuentran:</p>
+<p>* No se puede caminar con el balón sin botarlo.<br />* No se permite el contacto físico excesivo.<br />* Cada equipo debe respetar los límites de la cancha.<br />* Gana el equipo que obtenga más puntos al finalizar el partido.</p>
+<p>El baloncesto promueve valores como el trabajo en equipo, la disciplina, el respeto y la responsabilidad.</p>
+<p><img src="{{context_path}}/content/resources/unnamed.jpg" width="276" height="253" alt="" /><img src="{{context_path}}/content/resources/images (3).jpg" width="325" height="216" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781544693337-6qkzcycwc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El baloncesto es un deporte de equipo creado en 1891 por el profesor canadiense James Naismith. Su objetivo era desarrollar una actividad física que pudiera practicarse en espacios cerrados durante el invierno.</p>\n<p>Este deporte se juega entre dos equipos de cinco jugadores cada uno. El objetivo principal es anotar puntos introduciendo el balón en la canasta del equipo contrario y evitar que el adversario haga lo mismo.</p>\n<p>Entre las reglas más importantes se encuentran:</p>\n<p>* No se puede caminar con el balón sin botarlo.<br />* No se permite el contacto físico excesivo.<br />* Cada equipo debe respetar los límites de la cancha.<br />* Gana el equipo que obtenga más puntos al finalizar el partido.</p>\n<p>El baloncesto promueve valores como el trabajo en equipo, la disciplina, el respeto y la responsabilidad.</p>\n<p><img src=\"{{context_path}}/content/resources/unnamed.jpg\" width=\"276\" height=\"253\" alt=\"\" /><img src=\"{{context_path}}/content/resources/images (3).jpg\" width=\"325\" height=\"216\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfhsc4j-8ud91ermb</odePageId>
+  <odeParentPageId>page-mqfhplkf-v24c1peoh</odeParentPageId>
+  <pageName>Actividad 1</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfhsc4j-8ud91ermb</odePageId>
+      <odeBlockId>block-mqfhsdwo-9p80b2m6f</odeBlockId>
+      <blockName>Formulario</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfhsc4j-8ud91ermb</odePageId>
+          <odeBlockId>block-mqfhsdwo-9p80b2m6f</odeBlockId>
+          <odeIdeviceId>idevice-1781544821350-jysjrq19g</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1781544821350-jysjrq19g" data-evaluationb="false" data-evaluationid="7190bdc0-1887-4a6a-ad13-929784bbea00"></div>
+            <div id="frmMainContainer-idevice-1781544821350-jysjrq19g" class="form-IDevice" data-id="idevice-1781544821350-jysjrq19g">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Responde verdadero o falso segun corresponda</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-1781544821350-jysjrq19g">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1781544821350-jysjrq19g" style="display:none;">
+                      <button  id="frmStartGame-idevice-1781544821350-jysjrq19g" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1781544821350-jysjrq19g" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1781544821350-jysjrq19g" > </div>
+                        <div id="frmCover-idevice-1781544821350-jysjrq19g" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1781544821350-jysjrq19g" class="form-results-container inline">
+                        <div id="form-score-idevice-1781544821350-jysjrq19g" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-1781544821350-jysjrq19g" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1781544821350-jysjrq19g" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-1781544821350-jysjrq19g" data-pass-rate="" />
+                        <input id="form-button-reset-idevice-1781544821350-jysjrq19g" type="button" value="Reiniciar"
+                            data-id="idevice-1781544821350-jysjrq19g" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1781544821350-jysjrq19g" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-1781544821350-jysjrq19g" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer">
+                    <div class="Games-GetScore">
+                        <input id="frmPSendScore-idevice-1781544821350-jysjrq19g" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781544821350-jysjrq19g","evaluation":false,"evaluationID":"7190bdc0-1887-4a6a-ad13-929784bbea00","repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgYouScore":"Tu puntuación es","msgScore":"Puntuación","msgWeight":"Peso","msgYouLastScore":"La última puntuación guardada es","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgActityComply":"Ya ha realizado esta actividad.","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Formulario","msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgSaveScore":"Guardar la puntuación","msgResult":"Resultado","msgCheck":"Comprobar","msgReset":"Reiniciar","msgShowAnswers":"Mostrar respuestas","msgTestResultPass":"¡Felicidades! Has pasado la prueba","msgTestResultNotPass":"Lo siento. Has fallado la prueba","msgTrueFalseHelp":"Di si la afirmación es verdadera o falsa","msgDropdownHelp":"Elige la respuesta correcta entre las opciones propuestas","msgFillHelp":"Rellena los espacios en blanco con la palabra apropiada","msgSingleSelectionHelp":"Opción múltiple con solo una respuesta correcta","msgMultipleSelectionHelp":"Opción múltiple con varias respuestas correctas","msgPlayStart":"Pulsa aquí para empezar","msgTrue":"Verdadero","msgFalse":"Falso","msgNext":"Siguiente","msgPrevious":"Anterior","msgSuggestion":"Sugerencia"},"id":"idevice-1781544821350-jysjrq19g","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Responde verdadero o falso segun corresponda</p>","questionsData":[{"id":"1781544983935-5GC1G","activityType":"true-false","baseText":"<p>1. E baloncesto fue creado por James Naismth </p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1781545104206-PRDPL","activityType":"true-false","baseText":"<p>2. Cada equipo tiene 5 jugadores en la cancha </p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1781545150160-L1MTX","activityType":"true-false","baseText":"<p>3.Se puede correr con el balon sin botarlo</p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"0","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1781545220055-LKHGJ","activityType":"true-false","baseText":"<p>4.El objetivo es encestar en la canasta rival</p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"passRate":5,"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfi3c7w-hqoicggyr</odePageId>
+  <odeParentPageId>page-mqfhsc4j-8ud91ermb</odeParentPageId>
+  <pageName>Sección 2: La cancha, jugadores y sus posiciones</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 2: La cancha, jugadores y sus posiciones</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfi3c7w-hqoicggyr</odePageId>
+      <odeBlockId>block-mqfi3mbr-mnn4dq171</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfi3c7w-hqoicggyr</odePageId>
+          <odeBlockId>block-mqfi3mbr-mnn4dq171</odeBlockId>
+          <odeIdeviceId>idevice-1781545345477-nvnbvod19</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La cancha de baloncesto está dividida en diferentes áreas que permiten el desarrollo del juego. Entre ellas se encuentran la línea de tres puntos, la zona de tiro libre, la línea central y las canastas.</p>
+<p>Los jugadores se organizan en diferentes posiciones:</p>
+<p><strong>Base</strong></p>
+<p>Dirige el juego y organiza las jugadas ofensivas.</p>
+<p><strong>Escolta</strong></p>
+<p>Ayuda en la creación de juego y se destaca por sus lanzamientos.</p>
+<p><strong>Alero</strong></p>
+<p>Combina velocidad, defensa y capacidad anotadora.</p>
+<p><strong>Ala-pívot</strong></p>
+<p>Juega cerca de la canasta y participa en rebotes.</p>
+<p><strong>Pívot</strong></p>
+<p>Es generalmente el jugador más alto y domina la zona cercana al aro.</p>
+<p>Cada posición cumple una función importante para el éxito del equipo.</p>
+<p><img src="{{context_path}}/content/resources/posiciones-de-jugadores-en-baloncesto.jpg" width="663" height="429" alt="posicion de jugadores" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781545345477-nvnbvod19","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La cancha de baloncesto está dividida en diferentes áreas que permiten el desarrollo del juego. Entre ellas se encuentran la línea de tres puntos, la zona de tiro libre, la línea central y las canastas.</p>\n<p>Los jugadores se organizan en diferentes posiciones:</p>\n<p><strong>Base</strong></p>\n<p>Dirige el juego y organiza las jugadas ofensivas.</p>\n<p><strong>Escolta</strong></p>\n<p>Ayuda en la creación de juego y se destaca por sus lanzamientos.</p>\n<p><strong>Alero</strong></p>\n<p>Combina velocidad, defensa y capacidad anotadora.</p>\n<p><strong>Ala-pívot</strong></p>\n<p>Juega cerca de la canasta y participa en rebotes.</p>\n<p><strong>Pívot</strong></p>\n<p>Es generalmente el jugador más alto y domina la zona cercana al aro.</p>\n<p>Cada posición cumple una función importante para el éxito del equipo.</p>\n<p><img src=\"{{context_path}}/content/resources/posiciones-de-jugadores-en-baloncesto.jpg\" width=\"663\" height=\"429\" alt=\"posicion de jugadores\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfi8thz-es3z3bigy</odePageId>
+  <odeParentPageId>page-mqfi3c7w-hqoicggyr</odeParentPageId>
+  <pageName>Actividad 2</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfi8thz-es3z3bigy</odePageId>
+      <odeBlockId>block-mqficmd7-022lg37t4</odeBlockId>
+      <blockName>Formulario</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfi8thz-es3z3bigy</odePageId>
+          <odeBlockId>block-mqficmd7-022lg37t4</odeBlockId>
+          <odeIdeviceId>idevice-1781545765434-9izlerlj3</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1781545765434-9izlerlj3" data-evaluationb="false" data-evaluationid="7190bdc0-1887-4a6a-ad13-929784bbea00"></div>
+            <div id="frmMainContainer-idevice-1781545765434-9izlerlj3" class="form-IDevice" data-id="idevice-1781545765434-9izlerlj3">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Responde a las preguntas del cuestionario</span></span></p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-1781545765434-9izlerlj3">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1781545765434-9izlerlj3" style="display:none;">
+                      <button  id="frmStartGame-idevice-1781545765434-9izlerlj3" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1781545765434-9izlerlj3" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1781545765434-9izlerlj3" > </div>
+                        <div id="frmCover-idevice-1781545765434-9izlerlj3" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1781545765434-9izlerlj3" class="form-results-container inline">
+                        <div id="form-score-idevice-1781545765434-9izlerlj3" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-1781545765434-9izlerlj3" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1781545765434-9izlerlj3" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-1781545765434-9izlerlj3" data-pass-rate="" />
+                        <input id="form-button-reset-idevice-1781545765434-9izlerlj3" type="button" value="Reiniciar"
+                            data-id="idevice-1781545765434-9izlerlj3" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1781545765434-9izlerlj3" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-1781545765434-9izlerlj3" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer">
+                    <div class="Games-GetScore">
+                        <input id="frmPSendScore-idevice-1781545765434-9izlerlj3" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781545765434-9izlerlj3","evaluation":false,"evaluationID":"7190bdc0-1887-4a6a-ad13-929784bbea00","repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgYouScore":"Tu puntuación es","msgScore":"Puntuación","msgWeight":"Peso","msgYouLastScore":"La última puntuación guardada es","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgActityComply":"Ya ha realizado esta actividad.","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Formulario","msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgSaveScore":"Guardar la puntuación","msgResult":"Resultado","msgCheck":"Comprobar","msgReset":"Reiniciar","msgShowAnswers":"Mostrar respuestas","msgTestResultPass":"¡Felicidades! Has pasado la prueba","msgTestResultNotPass":"Lo siento. Has fallado la prueba","msgTrueFalseHelp":"Di si la afirmación es verdadera o falsa","msgDropdownHelp":"Elige la respuesta correcta entre las opciones propuestas","msgFillHelp":"Rellena los espacios en blanco con la palabra apropiada","msgSingleSelectionHelp":"Opción múltiple con solo una respuesta correcta","msgMultipleSelectionHelp":"Opción múltiple con varias respuestas correctas","msgPlayStart":"Pulsa aquí para empezar","msgTrue":"Verdadero","msgFalse":"Falso","msgNext":"Siguiente","msgPrevious":"Anterior","msgSuggestion":"Sugerencia"},"id":"idevice-1781545765434-9izlerlj3","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Responde a las preguntas del cuestionario</span></span></p>","questionsData":[{"id":"1781545863072-HD8QF","activityType":"fill","baseText":"<p>1. El <u>_______BASE___</u> es el jugador encargado de dirigir el juego y organizar las jugadas del equipo.</p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1781545938093-IIDV6","activityType":"fill","baseText":"<p>2. El <u>_ESCOLTA___</u> se destaca por su habilidad para realizar lanzamientos y anotar puntos.<br /></p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1781546023491-LLUHU","activityType":"fill","baseText":"<p>3. El <u>__ALERO__</u> combina funciones ofensivas y defensivas, apoyando a sus compañeros en diferentes zonas de la cancha.<br /></p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1781546121704-WHZ74","activityType":"fill","baseText":"<p>4. El <u>__ALA-PIVOT__</u> juega cerca de la canasta y ayuda a conseguir rebotes.</p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0}],"passRate":5,"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfilg58-tnl4xash2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Unidad 2: Fundamentos tecnicos del baloncesto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Unidad 2: Fundamentos tecnicos del baloncesto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfilg58-tnl4xash2</odePageId>
+      <odeBlockId>block-mqfimi92-55yehht2e</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfilg58-tnl4xash2</odePageId>
+          <odeBlockId>block-mqfimi92-55yehht2e</odeBlockId>
+          <odeIdeviceId>idevice-1781546226660-mpa51gbn6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para practicar baloncesto de manera efectiva es necesario dominar una serie de habilidades técnicas que permiten controlar el balón y participar activamente en el juego. Estas habilidades constituyen la base para el desarrollo deportivo y el desempeño de los jugadores dentro de la cancha.</p>
+<p>En esta unidad se estudiarán los fundamentos técnicos más importantes del baloncesto, como el dribbling, los pases, el lanzamiento y la defensa. Además, se analizará la importancia de estas técnicas para mejorar el rendimiento individual y colectivo, fortaleciendo al mismo tiempo valores como la perseverancia, el respeto y el trabajo en equipo.</p>
+<p><img src="{{context_path}}/content/resources/desktop_8a319556-e8ac-4d0e-adf2-7365a90bc2f8.jpg" width="626" height="516" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781546226660-mpa51gbn6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para practicar baloncesto de manera efectiva es necesario dominar una serie de habilidades técnicas que permiten controlar el balón y participar activamente en el juego. Estas habilidades constituyen la base para el desarrollo deportivo y el desempeño de los jugadores dentro de la cancha.</p>\n<p>En esta unidad se estudiarán los fundamentos técnicos más importantes del baloncesto, como el dribbling, los pases, el lanzamiento y la defensa. Además, se analizará la importancia de estas técnicas para mejorar el rendimiento individual y colectivo, fortaleciendo al mismo tiempo valores como la perseverancia, el respeto y el trabajo en equipo.</p>\n<p><img src=\"{{context_path}}/content/resources/desktop_8a319556-e8ac-4d0e-adf2-7365a90bc2f8.jpg\" width=\"626\" height=\"516\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfipe9w-etd8pttzs</odePageId>
+  <odeParentPageId>page-mqfilg58-tnl4xash2</odeParentPageId>
+  <pageName>Sección 3: El dribbling y los pases</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 3: El dribbling y los pases</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfipe9w-etd8pttzs</odePageId>
+      <odeBlockId>block-mqfipjpg-bp8355csy</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfipe9w-etd8pttzs</odePageId>
+          <odeBlockId>block-mqfipjpg-bp8355csy</odeBlockId>
+          <odeIdeviceId>idevice-1781546368514-0kz4tm40b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El dribbling o bote es la acción de controlar el balón haciéndolo rebotar contra el suelo. Esta habilidad permite desplazarse por la cancha manteniendo la posesión del balón.</p>
+<p>Existen diferentes tipos de dribbling:</p>
+<ul>
+<li> Dribbling de control.<br /></li>
+<li> Dribbling de velocidad.<br /></li>
+<li> Dribbling de protección.</li>
+</ul>
+<p>Los pases son fundamentales para el trabajo en equipo. Los más utilizados son:</p>
+<p><strong>Pase de pecho</strong></p>
+<p>Se realiza directamente hacia el compañero desde el pecho.</p>
+<p><strong>Pase picado</strong></p>
+<p>El balón rebota una vez en el suelo antes de llegar al receptor.</p>
+<p><strong>Pase por encima de la cabeza</strong></p>
+<p>Se utiliza para superar a los defensores.</p>
+<p>La correcta ejecución de estas técnicas facilita la circulación del balón y mejora el rendimiento del equipo.</p>
+<p><img src="{{context_path}}/content/resources/Pases baloncesto.PNG" width="666" height="548" alt="" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781546368514-0kz4tm40b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El dribbling o bote es la acción de controlar el balón haciéndolo rebotar contra el suelo. Esta habilidad permite desplazarse por la cancha manteniendo la posesión del balón.</p>\n<p>Existen diferentes tipos de dribbling:</p>\n<ul>\n<li> Dribbling de control.<br /></li>\n<li> Dribbling de velocidad.<br /></li>\n<li> Dribbling de protección.</li>\n</ul>\n<p>Los pases son fundamentales para el trabajo en equipo. Los más utilizados son:</p>\n<p><strong>Pase de pecho</strong></p>\n<p>Se realiza directamente hacia el compañero desde el pecho.</p>\n<p><strong>Pase picado</strong></p>\n<p>El balón rebota una vez en el suelo antes de llegar al receptor.</p>\n<p><strong>Pase por encima de la cabeza</strong></p>\n<p>Se utiliza para superar a los defensores.</p>\n<p>La correcta ejecución de estas técnicas facilita la circulación del balón y mejora el rendimiento del equipo.</p>\n<p><img src=\"{{context_path}}/content/resources/Pases baloncesto.PNG\" width=\"666\" height=\"548\" alt=\"\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfiteja-2i2vfiwz0</odePageId>
+  <odeParentPageId>page-mqfipe9w-etd8pttzs</odeParentPageId>
+  <pageName>Actividad 3</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 3</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfiteja-2i2vfiwz0</odePageId>
+      <odeBlockId>block-mqfitg0m-or1o4c2oq</odeBlockId>
+      <blockName>Formulario</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfiteja-2i2vfiwz0</odePageId>
+          <odeBlockId>block-mqfitg0m-or1o4c2oq</odeBlockId>
+          <odeIdeviceId>idevice-1781546550356-cu6fntuyd</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1781546550356-cu6fntuyd" data-evaluationb="false" data-evaluationid="7190bdc0-1887-4a6a-ad13-929784bbea00"></div>
+            <div id="frmMainContainer-idevice-1781546550356-cu6fntuyd" class="form-IDevice" data-id="idevice-1781546550356-cu6fntuyd">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Completa las siguientes oraciones</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-1781546550356-cu6fntuyd">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1781546550356-cu6fntuyd" style="display:none;">
+                      <button  id="frmStartGame-idevice-1781546550356-cu6fntuyd" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1781546550356-cu6fntuyd" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1781546550356-cu6fntuyd" > </div>
+                        <div id="frmCover-idevice-1781546550356-cu6fntuyd" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1781546550356-cu6fntuyd" class="form-results-container inline">
+                        <div id="form-score-idevice-1781546550356-cu6fntuyd" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-1781546550356-cu6fntuyd" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1781546550356-cu6fntuyd" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-1781546550356-cu6fntuyd" data-pass-rate="" />
+                        <input id="form-button-reset-idevice-1781546550356-cu6fntuyd" type="button" value="Reiniciar"
+                            data-id="idevice-1781546550356-cu6fntuyd" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1781546550356-cu6fntuyd" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-1781546550356-cu6fntuyd" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer">
+                    <div class="Games-GetScore">
+                        <input id="frmPSendScore-idevice-1781546550356-cu6fntuyd" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781546550356-cu6fntuyd","evaluation":false,"evaluationID":"7190bdc0-1887-4a6a-ad13-929784bbea00","repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgYouScore":"Tu puntuación es","msgScore":"Puntuación","msgWeight":"Peso","msgYouLastScore":"La última puntuación guardada es","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgActityComply":"Ya ha realizado esta actividad.","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Formulario","msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgSaveScore":"Guardar la puntuación","msgResult":"Resultado","msgCheck":"Comprobar","msgReset":"Reiniciar","msgShowAnswers":"Mostrar respuestas","msgTestResultPass":"¡Felicidades! Has pasado la prueba","msgTestResultNotPass":"Lo siento. Has fallado la prueba","msgTrueFalseHelp":"Di si la afirmación es verdadera o falsa","msgDropdownHelp":"Elige la respuesta correcta entre las opciones propuestas","msgFillHelp":"Rellena los espacios en blanco con la palabra apropiada","msgSingleSelectionHelp":"Opción múltiple con solo una respuesta correcta","msgMultipleSelectionHelp":"Opción múltiple con varias respuestas correctas","msgPlayStart":"Pulsa aquí para empezar","msgTrue":"Verdadero","msgFalse":"Falso","msgNext":"Siguiente","msgPrevious":"Anterior","msgSuggestion":"Sugerencia"},"id":"idevice-1781546550356-cu6fntuyd","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Completa las siguientes oraciones</p>","questionsData":[{"id":"1781546732633-QPX7X","activityType":"fill","baseText":"<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">1.El </span></span><u><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">_dribbling_</span></span></u><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> consiste en botar el balón de manera controlada.</span></span></p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1781546787417-BCZ20","activityType":"fill","baseText":"<p>2. El pase de <u>pecho </u>se realiza desde el pecho.<br /></p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1781546843978-NT2FA","activityType":"fill","baseText":"<p>3. El pase  <u>picado</u> rebota una vez en el suelo.<br /></p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1781546891290-X325I","activityType":"fill","baseText":"<p>4.Los pases favorecen el trabajo en<u> equipo</u></p>","feedbackRight":"increible","feedbackWrong":"te quedo mal ","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0}],"passRate":5,"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfj24ys-x2jvbukt2</odePageId>
+  <odeParentPageId>page-mqfiteja-2i2vfiwz0</odeParentPageId>
+  <pageName>Sección 4: lanzamiento, defensa y los valores deportivos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 4: lanzamiento, defensa y los valores deportivos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfj24ys-x2jvbukt2</odePageId>
+      <odeBlockId>block-mqfj27w2-9lbw2dcz6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfj24ys-x2jvbukt2</odePageId>
+          <odeBlockId>block-mqfj27w2-9lbw2dcz6</odeBlockId>
+          <odeIdeviceId>idevice-1781546959728-61qh2jbct</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El lanzamiento es la acción mediante la cual un jugador intenta anotar puntos. Para lograr un lanzamiento efectivo es importante mantener una postura adecuada, coordinar los movimientos y dirigir correctamente el balón.</p>
+<p>Entre los tipos de lanzamiento más comunes se encuentran:</p>
+<ul>
+<li>Tiro libre.</li>
+<li> Bandeja.<br /></li>
+<li> Tiro de media distancia.<br /></li>
+<li> Triple.</li>
+</ul>
+<p>La defensa es igualmente importante, ya que busca impedir que el equipo contrario anote puntos. Una buena defensa requiere concentración, rapidez y trabajo colectivo.</p>
+<p>Además de las habilidades técnicas, el baloncesto fomenta valores como:</p>
+<ul>
+<li> Respeto.</li>
+<li>Solidaridad. </li>
+<li> Cooperación.</li>
+<li> Honestidad.<br /></li>
+<li> Perseverancia.</li>
+</ul>
+<p>Estos valores contribuyen al desarrollo integral de los estudiantes dentro y fuera del ámbito deportivo.  <br /><img src="{{context_path}}/content/resources/jugadores-golden-state-warriors-RBHd7boWj38Bu2kdN4Hp7EO-1200x648@Relevo.webp" width="1200" height="648" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781546959728-61qh2jbct","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El lanzamiento es la acción mediante la cual un jugador intenta anotar puntos. Para lograr un lanzamiento efectivo es importante mantener una postura adecuada, coordinar los movimientos y dirigir correctamente el balón.</p>\n<p>Entre los tipos de lanzamiento más comunes se encuentran:</p>\n<ul>\n<li>Tiro libre.</li>\n<li> Bandeja.<br /></li>\n<li> Tiro de media distancia.<br /></li>\n<li> Triple.</li>\n</ul>\n<p>La defensa es igualmente importante, ya que busca impedir que el equipo contrario anote puntos. Una buena defensa requiere concentración, rapidez y trabajo colectivo.</p>\n<p>Además de las habilidades técnicas, el baloncesto fomenta valores como:</p>\n<ul>\n<li> Respeto.</li>\n<li>Solidaridad. </li>\n<li> Cooperación.</li>\n<li> Honestidad.<br /></li>\n<li> Perseverancia.</li>\n</ul>\n<p>Estos valores contribuyen al desarrollo integral de los estudiantes dentro y fuera del ámbito deportivo.  <br /><img src=\"{{context_path}}/content/resources/jugadores-golden-state-warriors-RBHd7boWj38Bu2kdN4Hp7EO-1200x648@Relevo.webp\" width=\"1200\" height=\"648\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqfj69eg-pmkxqzqe5</odePageId>
+  <odeParentPageId>page-mqfj24ys-x2jvbukt2</odeParentPageId>
+  <pageName>Actividad 4</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 4</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqfj69eg-pmkxqzqe5</odePageId>
+      <odeBlockId>block-mqfj9lhr-cnxwkphhq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqfj69eg-pmkxqzqe5</odePageId>
+          <odeBlockId>block-mqfj9lhr-cnxwkphhq</odeBlockId>
+          <odeIdeviceId>idevice-1781547303950-nzilpbq3l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>RESPONDE ESTAS PREGUNTAS EN TU CUADERNO Y MANDALE UNA FOTO A TU PROFE </p>
+<p><br /></p>
+<ul>
+<li>1. ¿Qué es un lanzamiento en baloncesto?<br /></li>
+<li>2. Menciona dos tipos de lanzamiento.</li>
+<li>3. ¿Por qué es importante la defensa?<br /></li>
+<li>4. Escribe tres valores que fomenta el baloncesto.<br /></li>
+<li>5. Explica cómo el trabajo en equipo ayuda a ganar un partido.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781547303950-nzilpbq3l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>RESPONDE ESTAS PREGUNTAS EN TU CUADERNO Y MANDALE UNA FOTO A TU PROFE </p>\n<p><br /></p>\n<ul>\n<li>1. ¿Qué es un lanzamiento en baloncesto?<br /></li>\n<li>2. Menciona dos tipos de lanzamiento.</li>\n<li>3. ¿Por qué es importante la defensa?<br /></li>\n<li>4. Escribe tres valores que fomenta el baloncesto.<br /></li>\n<li>5. Explica cómo el trabajo en equipo ayuda a ganar un partido.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
